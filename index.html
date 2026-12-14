@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Šimon Polan — Software Engineer</title>
+  <meta name="description" content="Šimon Polan — Senior Windows Developer at TruU, founder of i-Nástěnky / i-Boards and Gryfo. .NET, C#, Azure, Prague.">
+  <meta property="og:title" content="Šimon Polan — Software Engineer">
+  <meta property="og:description" content="Senior Windows Developer at TruU. Founder of i-Nástěnky / i-Boards and Gryfo.">
+  <meta property="og:image" content="https://simonpolan.com/assets/simon-polan.jpg">
+  <meta property="og:url" content="https://simonpolan.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e3a8a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23ffffff'%3EŠP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo"><span class="logo-mark">ŠP</span> simonpolan.com</a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow mono">// software engineer · Prague, Czechia</p>
+          <h1>Šimon Polan</h1>
+          <p class="lead">
+            I build secure, scalable software on <strong>.NET</strong> and <strong>Azure</strong>.
+            Senior Windows Developer at <strong>TruU</strong>, ex-<strong>Microsoft</strong> Identity,
+            and founder of <strong>i-Nástěnky&nbsp;/&nbsp;i-Boards</strong> and <strong>Gryfo</strong>.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">See my projects</a>
+            <a href="https://www.linkedin.com/in/simon-polan/" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+          <ul class="hero-stats">
+            <li><span class="stat-num"><span id="years-coding">15</span>+</span><span class="stat-label">years shipping software</span></li>
+            <li><span class="stat-num">2015</span><span class="stat-label">founded i&#8209;Boards /&nbsp;i&#8209;Nástěnky</span></li>
+            <li><span class="stat-num">C#</span><span class="stat-label">.NET · Azure · SQL</span></li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <img src="assets/simon-polan.jpg" alt="Portrait of Šimon Polan" width="1000" height="1000">
+          </div>
+          <div class="photo-badge mono"><span class="dot"></span> Building at TruU</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>Engineer, architect, founder.</h2>
+        </div>
+        <div class="prose">
+          <p>
+            I'm an enthusiastic software engineer with a track record of both being part of and leading
+            engineering teams — from bespoke systems in the pharmaceutical industry, through critical
+            identity infrastructure at Microsoft, to password-less authentication at TruU.
+          </p>
+          <p>
+            Alongside that, I've been running my own product business since 2015: a cloud-native digital
+            signage platform used by companies and institutions across Czechia. I care about clean architecture, great user
+            experience and software that's simple to deploy and operate.
+          </p>
+          <p>
+            Lately a big part of my work is AI: integrating AI into products (like Gryfo's email parsing),
+            orchestrating agents and building automated workflows, and helping teams onboard to
+            AI-assisted engineering in their day-to-day work.
+          </p>
+          <p>
+            Away from the keyboard I'm a proud father of two. I also play bass guitar and drums in several bands, and enjoy cars.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section section-tinted">
+      <div class="container">
+        <h2>Things I've founded &amp; built</h2>
+
+        <div class="cards">
+          <article class="card card-feature">
+            <div class="card-head">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </span>
+              <div>
+                <h3>i-Nástěnky <span class="muted">/ i-Boards</span></h3>
+                <p class="card-sub mono">Founder · architect · developer · since 2015</p>
+              </div>
+            </div>
+            <p>
+              Digital notice boards that take care of themselves — a SaaS digital signage platform for
+              centrally managing content on any number of screens, from offices, factories and hotel
+              receptions to public institutions and large enterprise networks.
+            </p>
+            <ul class="highlights">
+              <li><strong>AI built in</strong> — an AI layout editor designs the screen from a description, AI writes posts, and an AI module builds content and keeps filling it with live data from a chosen source.</li>
+              <li><strong>Connects to any system</strong> — data from third-party systems loads onto the screens automatically, no manual retyping.</li>
+              <li><strong>Runs on any screen</strong> — Windows PCs, smart TVs, Raspberry Pi, touch panels and tablets; content is stored on the device, so it keeps running during internet outages.</li>
+              <li><strong>Web boards</strong> — every board is also available via a unique link on any laptop, tablet or phone, with mobile apps in development.</li>
+              <li><strong>Secure on Microsoft Azure</strong> — cloud-native .NET platform with Microsoft 365 single sign-on, plus one-click urgent notices to all or selected displays.</li>
+            </ul>
+            <ul class="tags">
+              <li>.NET</li><li>Azure</li><li>AI</li><li>Microsoft 365 SSO</li><li>Modular architecture</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://iboards.ai" target="_blank" rel="noopener">iboards.ai ↗</a>
+              <a href="https://my.iboards.ai/boards/sample-board/" target="_blank" rel="noopener">See a sample board ↗</a>
+            </div>
+          </article>
+
+          <article class="card card-feature">
+            <div class="card-head">
+              <span class="card-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+              </span>
+              <div>
+                <h3>Gryfo <span class="muted">— your money's guardian</span></h3>
+                <p class="card-sub mono">Founder · developer · early access</p>
+              </div>
+            </div>
+            <p>
+              A personal &amp; household finance app that shows where your money is heading, not just where
+              it went.
+            </p>
+            <ul class="highlights">
+              <li><strong>AI email parsing</strong> — turns bank payment emails into structured transactions; new formats mapped in one click, with amounts and account numbers masked.</li>
+              <li><strong>No bank login</strong> — works with any bank that sends payment emails, or with manual entry.</li>
+              <li><strong>Forecasting &amp; early warnings</strong> — predicts balances and flags uncovered, missed or pricier payments before they hurt.</li>
+              <li><strong>Shared yet private</strong> — household workspaces with per-payment privacy, per-user language and owner-enforced two-step sign-in.</li>
+              <li><strong>Depth where it matters</strong> — auto-paired transfers, multi-currency at official rates, VAT, loans, investments and a customizable dashboard.</li>
+            </ul>
+            <ul class="tags">
+              <li>SaaS</li><li>AI email parsing</li><li>Forecasting</li><li>Household sharing</li><li>Privacy by design</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://gryfo.app" target="_blank" rel="noopener">gryfo.app ↗</a>
+              <a href="https://my.gryfo.app/register" target="_blank" rel="noopener">Get early access ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <h2>Where I've worked</h2>
+
+        <ol class="timeline">
+          <li>
+            <div class="tl-date mono">2026 — now</div>
+            <div class="tl-body">
+              <h3>Founder <span class="at">@ Gryfo</span></h3>
+              <p>Founder and developer of Gryfo, a personal &amp; household finance app that forecasts where your money is heading. It uses AI to read bank payment emails, sort them into categories and match them to your plan, and warns you before an account runs short.</p>
+              <ul class="highlights">
+                <li><strong>AI email parsing</strong> with amounts and account numbers masked before processing.</li>
+                <li><strong>Balance forecasting engine</strong> that detects uncovered, missed and pricier payments.</li>
+                <li><strong>Multi-user households</strong> with per-payment privacy and owner-enforced two-step sign-in.</li>
+              </ul>
+              <ul class="tags"><li>SaaS</li><li>AI</li><li>Web app</li><li>Fintech</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2025 — now</div>
+            <div class="tl-body">
+              <h3>Senior Windows Developer <span class="at">@ TruU, Inc.</span></h3>
+              <p>Building the Windows side of TruU's intelligent password-less authentication platform — software that learns how people work and keeps them more secure.</p>
+              <ul class="highlights">
+                <li><strong>Windows client</strong> of a password-less, behaviour-based authentication platform.</li>
+                <li><strong>End-to-end ownership</strong> of complex features with minimal oversight.</li>
+              </ul>
+              <ul class="tags"><li>C#</li><li>.NET</li><li>Windows</li><li>Identity &amp; auth</li><li>Security</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2015 — now</div>
+            <div class="tl-body">
+              <h3>Founder <span class="at">@ i-Nástěnky / i-Boards</span></h3>
+              <p>Founder, architect and developer of a SaaS digital signage platform built on .NET and hosted on Azure, now with AI-assisted layout and content creation. Focused on UX, simplicity, scalability and fast deployment.</p>
+              <ul class="highlights">
+                <li><strong>Architecture</strong> of a modular, cloud-native multi-customer SaaS on Azure.</li>
+                <li><strong>AI features</strong>: layout generation, article writing and a self-updating AI content module.</li>
+                <li><strong>Offline-resilient player</strong> for Windows, smart TVs and Raspberry Pi, plus web boards.</li>
+                <li><strong>Integrations</strong> with third-party systems and Microsoft 365 single sign-on.</li>
+              </ul>
+              <ul class="tags"><li>.NET</li><li>ASP.NET</li><li>Azure</li><li>AI</li><li>SQL Server</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2023 — 2024</div>
+            <div class="tl-body">
+              <h3>Software Engineer <span class="at">@ Microsoft</span></h3>
+              <p>Microsoft Identity division — engineering a critical system other Identity teams (e.g. Entra ID) rely on to run their systems and products safely and easily.</p>
+              <ul class="highlights">
+                <li><strong>Critical internal platform</strong> in Microsoft Identity used by teams such as Entra ID.</li>
+                <li><strong>Full engineering lifecycle</strong> at enterprise scale, in close collaboration with partner teams.</li>
+              </ul>
+              <ul class="tags"><li>Identity</li><li>Entra ID</li><li>Large-scale systems</li><li>Reliability</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2018 — 2023</div>
+            <div class="tl-body">
+              <h3>Lead Software Engineer <span class="at">@ PrimeVigilance</span></h3>
+              <p>Founding member and later lead of the development team at a pharmacovigilance company. Led an international team of developers, set its technical direction and architecture, and delivered bespoke full-stack .NET systems for the business.</p>
+              <ul class="highlights">
+                <li><strong>Led an international team</strong> and owned the technical direction and architecture.</li>
+                <li><strong>Regulatory data exchange</strong> with E2B R2/R3 safety reports and MedDRA coding.</li>
+                <li><strong>Infrastructure as code</strong> with Terraform on Azure, CI/CD in Azure DevOps.</li>
+                <li><strong>Process automation</strong> with RPA and document capture (Automation Anywhere, ABBYY FlexiCapture).</li>
+              </ul>
+              <ul class="tags"><li>C#</li><li>.NET</li><li>ASP.NET</li><li>Azure</li><li>Terraform</li><li>Azure DevOps</li><li>SQL Server</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2016 — 2018</div>
+            <div class="tl-body">
+              <h3>IT Consultant <span class="at">@ CC unLimited</span></h3>
+              <p>IT support for schools and companies, plus custom software for data integration and presentation — including an early ad-hoc digital signage solution.</p>
+              <ul class="highlights">
+                <li><strong>Data integration</strong>: scrapers for portals without a public API.</li>
+                <li><strong>Infrastructure</strong>: Windows support, network device configuration and hardware installation.</li>
+              </ul>
+              <ul class="tags"><li>Windows</li><li>Networking</li><li>Data integration</li></ul>
+            </div>
+          </li>
+          <li>
+            <div class="tl-date mono">2011 — 2015</div>
+            <div class="tl-body">
+              <h3>Freelance Developer</h3>
+              <p>Where it all started: small websites for local organizations, apps for schools, and customer and store management systems for small shops.</p>
+              <ul class="highlights">
+                <li><strong>Websites</strong> for local organizations.</li>
+                <li><strong>Customer and store management systems</strong> for small shops.</li>
+              </ul>
+              <ul class="tags"><li>PHP</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-tinted">
+      <div class="container">
+        <h2>Skills &amp; certifications</h2>
+
+        <div class="skills-grid">
+          <div class="skill-group skill-group--wide">
+            <h3>AI engineering</h3>
+            <ul class="tags">
+              <li>AI integration into products</li><li>LLM APIs</li><li>AI agents &amp; orchestration</li><li>Multi-agent workflows</li><li>Workflow automation</li><li>Prompt &amp; context engineering</li><li>AI-assisted development</li><li>Team AI onboarding &amp; enablement</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; languages</h3>
+            <ul class="tags">
+              <li>C#</li><li>.NET</li><li>ASP.NET MVC</li><li>ASP.NET Web API</li><li>.NET Framework</li><li>C / C++</li><li>Python</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud &amp; DevOps</h3>
+            <ul class="tags">
+              <li>Azure</li><li>Azure DevOps</li><li>Terraform (IaC)</li><li>IaaS / PaaS</li><li>CI/CD</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Data &amp; platforms</h3>
+            <ul class="tags">
+              <li>SQL Server</li><li>Windows</li><li>Windows Server</li><li>Identity &amp; auth</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Web</h3>
+            <ul class="tags">
+              <li>JavaScript</li><li>HTML</li><li>CSS</li><li>PHP</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="certs">
+          <h3>Trainings &amp; certifications</h3>
+          <ul>
+            <li><span>AZ-304 Microsoft Azure Architect Design</span><span class="mono muted">2021</span></li>
+            <li><span>AZ-303 Microsoft Azure Architect Technologies</span><span class="mono muted">2021</span></li>
+            <li><span>AZ-104 Microsoft Azure Administrator</span><span class="mono muted">2021</span></li>
+            <li><span>AZ-400 Designing and Implementing Microsoft DevOps Solutions</span><span class="mono muted">2020</span></li>
+            <li><span>Automation Anywhere Certified Advanced RPA Professional</span><span class="mono muted">2018</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations -->
+    <section id="recommendations" class="section">
+      <div class="container">
+        <h2>What people say</h2>
+        <div class="quotes">
+          <figure class="quote">
+            <blockquote>
+              “Šimon reported to me at TruU, where he played a key role in developing the Windows side of our
+              password-less authentication platform. He’s a technically sharp, self-driven engineer with strong
+              expertise in .NET and C# who consistently delivered high-quality work with minimal oversight.
+              What impressed me most was his ability to take ownership of complex problems and see them through
+              end to end. He’s a great teammate and a genuinely strong developer — I’d be glad to work with him
+              again and highly recommend him.”
+            </blockquote>
+            <figcaption>
+              <strong>Maksim Vialykh</strong>
+              <span class="mono">Šimon’s manager at TruU</span>
+            </figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>
+              “Šimon is an extremely talented person with strong will and amazing drive. I had a great chance to
+              work with him while he supported our infrastructure and during the start of the RPA development
+              team. In all aspects, Šimon always did something extra and always was one of the most active team
+              members. I can only say that I am looking forward to a future where we will work together again.
+              I am sure that he is a great addition to any team.”
+            </blockquote>
+            <figcaption>
+              <strong>Lukáš Petřík</strong>
+              <span class="mono">Worked with Šimon at PrimeVigilance</span>
+            </figcaption>
+          </figure>
+        </div>
+        <p class="quotes-more">
+          <a href="https://www.linkedin.com/in/simon-polan/details/recommendations/" target="_blank" rel="noopener">All recommendations on LinkedIn ↗</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-inner">
+        <h2>Let's build something.</h2>
+        <p class="lead">Open to interesting engineering conversations, digital signage projects and collaboration.</p>
+        <div class="hero-cta">
+          <a href="https://www.linkedin.com/in/simon-polan/" class="btn btn-light" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+          <a href="https://github.com/simonpolan" class="btn btn-ghost-light" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Šimon Polan</span>
+      <span class="mono muted">Prague, Czechia</span>
+    </div>
+  </footer>
+  <script type="module">
+    const CAREER_START_YEAR = 2011;
+    const currentYear = new Date().getFullYear();
+    document.getElementById("year").textContent = currentYear;
+    document.getElementById("years-coding").textContent = currentYear - CAREER_START_YEAR;
+  </script>
+</body>
+</html>
